@@ -1,0 +1,10 @@
+# Why
+
+Doesn't DSC test infrastructure?
+
+Yes, but...
+
+# How
+
+Using Pester as a framework to run and organize tests.
+
