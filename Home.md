@@ -8,3 +8,4 @@ Yes, but...
 
 Using Pester as a framework to run and organize tests.
 
+[Functions](Functions)
