@@ -8,4 +8,5 @@ Yes, but...
 
 Using Pester as a framework to run and organize tests.
 
-[Functions](Functions)
+- [Functions](Functions)
+- [How to create a new Test](CreateATest)
