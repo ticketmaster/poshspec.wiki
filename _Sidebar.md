@@ -1,3 +1,11 @@
+**Getting Started**
+
+* [Intro](Introduction.md)
+
+**Contributing**
+
+* [Create A New Function](CreateATest)
+
 **Functions**
 
 * [CimObject](Function-CimObject)

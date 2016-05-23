@@ -8,7 +8,8 @@ Yes, but...
 
 # How
 
-Using Pester as a framework to run and organize tests.
+Read the [Intro](Introduction).
 
-- [Functions](Functions)
-- [How to create a new Test](CreateATest)
+Check out the list of available functions.
+
+Contribute by creating a [new test function](CreateATest).
