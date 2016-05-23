@@ -25,8 +25,8 @@
 >         OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 >         about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216). 
     
-**Example 1**    
+**EXAMPLE 1**    
 >    `PS C:\>CimObject Win32_OperatingSystem SystemDirectory { Should Be C:\WINDOWS\system32 }`
 
-**Example 2**
+**EXAMPLE 2**
 >    `PS C:\>CimObject root\StandardCimv2\MSFT_NetOffloadGlobalSetting ReceiveSideScaling { Should Be Enabled }` 
