@@ -4,7 +4,7 @@
 Test DNS resolution to a host.
 
 ## DESCRIPTION
-Text=Test DNS resolution to a host.
+Test DNS resolution to a host.
 
 ## PARAMETERS
 

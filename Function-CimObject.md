@@ -4,7 +4,7 @@
 Test the value of a CimObject Property.
 
 ## DESCRIPTION
-Text=Test the value of a CimObject Property.
+Test the value of a CimObject Property.
 The Class can be provided with the Namespace.
 See Example.
 
