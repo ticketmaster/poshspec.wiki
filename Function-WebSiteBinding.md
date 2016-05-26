@@ -40,7 +40,7 @@ Used To Determine if Website is Running Desired Binding
 ```powershell
 [Parameter(
   Mandatory = $true,
-  Position = 3,
+  Position = 4,
   ParameterSetName = 'Set 1')]
 ```
 
