@@ -1,6 +1,6 @@
 **Getting Started**
 
-* [Intro](Introduction.md)
+* [Intro](Introduction)
 
 **Contributing**
 
