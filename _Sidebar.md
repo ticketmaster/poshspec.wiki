@@ -5,6 +5,7 @@
 **Contributing**
 
 * [Create A New Function](CreateATest)
+* [Contributors](Contributors)
 
 **Functions**
 
