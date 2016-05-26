@@ -18,5 +18,8 @@
 * [LocalGroup](Function-LocalGroup)
 * [Package](Function-Package)
 * [Service](Function-Service)
+* [SoftwareProduct](Function-SoftwareProduct)
 * [TcpPort](Function-TcpPort)
 * [Registry](Function-Registry)
+* [WebSite](Function-WebSite)
+* [WebSiteBinding](Function-WebSiteBinding)
