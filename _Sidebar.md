@@ -18,6 +18,7 @@
 * [Interface](Function-Interface)
 * [LocalGroup](Function-LocalGroup)
 * [Package](Function-Package)
+* [SecurityOption](Function-SecurityOption)
 * [Service](Function-Service)
 * [SoftwareProduct](Function-SoftwareProduct)
 * [TcpPort](Function-TcpPort)
