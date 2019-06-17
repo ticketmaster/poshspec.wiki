@@ -91,11 +91,11 @@ Assertions: -Be, -BeExactly, -BeNullOrEmpty, -Match, -MatchExactly
 ### -------------------------- EXAMPLE 1 --------------------------
 
 ```powershell
-UserRightsAssignment ByRight 'SeNetworkLogonRight' { Should Be @("BUILTIN\Users","BUILTIN\Administrators") }
+UserRightsAssignment ByRight 'SeNetworkLogonRight' { Should -Be @("BUILTIN\Users","BUILTIN\Administrators") }
 ```
 
 ### -------------------------- EXAMPLE 2 --------------------------
 
 ```powershell
-UserRightsAssignment ByAccount 'BUILTIN\Users' { should Not Match "SeServiceLogonRight" }
+UserRightsAssignment ByAccount 'BUILTIN\Users' { should -Not -Match "SeServiceLogonRight" }
 ```

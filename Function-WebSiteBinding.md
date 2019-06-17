@@ -1,9 +1,11 @@
 # WebSiteBinding
 
 ## SYNOPSIS
+
 Test Binding of Web Site
 
 ## DESCRIPTION
+
 Used To Determine if Website is Running Desired Binding
 
 ## PARAMETERS
@@ -46,9 +48,11 @@ Used To Determine if Website is Running Desired Binding
 
 
 ## Assertions
+
 Match, Be
 
 ## EXAMPLES
+
 ### -------------------------- EXAMPLE 1 --------------------------
 
 ```powershell

@@ -1,9 +1,11 @@
 # SoftwareProduct
 
 ## SYNOPSIS
+
 Test the installed Software Packages.
 
 ## DESCRIPTION
+
 Test the Existance of a Software Package or the Value of a given Property.
 
 ## PARAMETERS
@@ -37,9 +39,11 @@ Test the Existance of a Software Package or the Value of a given Property.
 
 
 ## Assertions
+
 Be, BeExactly, Exist, Match, MatchExactly
 
 ## EXAMPLES
+
 ### -------------------------- EXAMPLE 1 --------------------------
 
 ```powershell

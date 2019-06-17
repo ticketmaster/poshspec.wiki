@@ -1,9 +1,11 @@
 # TcpPort
 
 ## SYNOPSIS
+
 Test a a Tcp Port.
 
 ## DESCRIPTION
+
 Test that a Tcp Port is listening and optionally validate any TestNetConnectionResult property.
 
 ## PARAMETERS
@@ -45,9 +47,11 @@ Test that a Tcp Port is listening and optionally validate any TestNetConnectionR
 ```
 
 ## Assertions
+
  Be, BeExactly, Match, MatchExactly
 
 ## EXAMPLES
+
 ### -------------------------- EXAMPLE 1 --------------------------
 
 ```powershell
