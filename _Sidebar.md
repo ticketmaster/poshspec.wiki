@@ -30,5 +30,6 @@
 * [SoftwareProduct](Function-SoftwareProduct)
 * [TcpPort](Function-TcpPort)
 * [UserRightsAssignment](Function-UserRightsAssignment)
+* [Volume](Function-Volume)
 * [WebSite](Function-WebSite)
 * [WebSiteBinding](Function-WebSiteBinding)
