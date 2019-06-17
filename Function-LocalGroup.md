@@ -1,9 +1,11 @@
 # LocalGroup
 
 ## SYNOPSIS
+
 Test if a local group exists.
 
 ## DESCRIPTION
+
 Test if a local group exists.
 
 ## PARAMETERS
