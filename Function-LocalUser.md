@@ -6,7 +6,7 @@ Test if a local user exists and is enabled.
 
 ## DESCRIPTION
 
-Uses the `Win32_UserAccount` class to test if a local user exists and is enabled.
+Uses the `Win32_UserAccount` WMI class to test if a local user exists and is enabled.
 
 ## PARAMETERS
 
@@ -18,14 +18,6 @@ The local user name to test for. Eg 'Guest'
 [Parameter(Mandatory, Position=1, ParameterSetName="Default")]
 [Parameter(Mandatory, Position=1, ParameterSetName="Property")]
 [Alias("Path")]
-```
-
-### Property [String]
-
-The Property to be expanded. If ommitted, Property will default to status. Can handle nested objects within properties.
-
-```powershell
-[Parameter(Position=2, ParameterSetName="Property")]
 ```
 
 ### Should [ScriptBlock]
@@ -58,5 +50,5 @@ LocalUser 'Guest' Disabled { Should -Be $true }
 ### -------------------------- EXAMPLE 3 --------------------------
 
 ```powershell
-LocalUser 'Administrator' Enabled { Should -Be $true }
+LocalUser 'Administrator' Disabled { Should -Be $false }
 ```
