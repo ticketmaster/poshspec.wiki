@@ -9,6 +9,8 @@
 
 **Functions**
 
+* [AppPool](Function-AppPool)
+* [AuditPolicy](Function-AuditPolicy)
 * [CimObject](Function-CimObject)
 * [DnsHost](Function-DnsHost)
 * [File](Function-File)
