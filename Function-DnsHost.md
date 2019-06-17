@@ -1,9 +1,11 @@
 # DnsHost
 
 ## SYNOPSIS
+
 Test DNS resolution to a host.
 
 ## DESCRIPTION
+
 Test DNS resolution to a host.
 
 ## PARAMETERS
@@ -27,17 +29,18 @@ Test DNS resolution to a host.
 ```
 
 ## Assertions
-Be
+
+-Be
 
 ## EXAMPLES
 ### -------------------------- EXAMPLE 1 --------------------------
 
 ```powershell
-dnshost nonexistenthost.mymadeupdomain.tld { should be $null }
+dnshost nonexistenthost.mymadeupdomain.tld { should -Be $null }
 ```
 
 ### -------------------------- EXAMPLE 2 --------------------------
 
 ```powershell
-dnshost www.google.com { should not be $null }
+dnshost www.google.com { should -Not -Be $null }
 ```

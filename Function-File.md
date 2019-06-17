@@ -4,7 +4,8 @@
 Test a File.
 
 ## DESCRIPTION
-Test the Existance or Contents of a File.
+
+Test the existence or contents of a file.
 
 ## PARAMETERS
 
@@ -27,17 +28,18 @@ Test the Existance or Contents of a File.
 ```
 
 ## Assertions
-Exist and Contain
+
+-Exist and -FileContentMatch
 
 ## EXAMPLES
 ### -------------------------- EXAMPLE 1 --------------------------
 
 ```powershell
-File C:\inetpub\wwwroot\iisstart.htm { Should Exist }
+File C:\inetpub\wwwroot\iisstart.htm { Should -Exist }
 ```
 
 ### -------------------------- EXAMPLE 2 --------------------------
 
 ```powershell
-File C:\inetpub\wwwroot\iisstart.htm { Should Contain 'text-align:center' }
+File C:\inetpub\wwwroot\iisstart.htm { Should -FileContentMatch 'text-align:center' }
 ```

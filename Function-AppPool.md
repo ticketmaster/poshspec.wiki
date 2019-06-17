@@ -6,7 +6,7 @@ Test an IIS Application Pool.
 
 ## DESCRIPTION
 
-Use To determine if an IIS Application Pool is Running and validate various properties.
+Use to determine if an IIS Application Pool is running and validate various properties.
 
 ## PARAMETERS
 
